@@ -46,6 +46,8 @@
 // executesThreeTimes(callback);
 
 // 5. Write a program where a function returns another function that adds a specific number to its argument (closure).
+
+
 // 6. Demonstrate first-class functions by storing multiple functions in an array and calling them one by one.
 // 7. Write a function that takes two numbers and a callback function, and applies the callback to those numbers (e.g., addition, subtraction).
 

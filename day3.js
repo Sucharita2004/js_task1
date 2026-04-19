@@ -50,7 +50,7 @@
 // 5. Use logical operators to check if a year is a leap year or not.
 
 // let leapYear = (year) => {
-//     if ((year % 4 === 0) && (year % 100 != 0) || (year % 400 == 0)) {
+//     if ((year % 4 === 0) && (year % 100 != 0) || (year % 400 === 0)) {
 //         return ("leap year")
 //     } else {
 //         return ("not leap year")
@@ -60,9 +60,37 @@
 
 // 6. Demonstrate the use of the nullish coalescing operator (??) with multiple fallback values.
 
+// let a;
+
+// let print=()=>{
+//     return b = a ?? "abcd"
+
+// }
+// console.log(print());
+
+
+
 
 // 7. Write a program that uses bitwise operators to check if a given number is a power of 2.
+
+let number = (num) => {
+
+    if ((num & 1) === 0) {
+        return ("Power of 2");
+    } else {
+        return ("Not power of 2");
+    }
+    return num;
+}
+console.log(number(7));
 
 
 // 8. Write a program that calculates the area of a rectangle only if both length and breadth are greater than 0, using short-circuit evaluation (&&). 
 
+// let rectangle=(length, breadth)=>{
+//     if(length > 0 &&  breadth > 0){
+//         return length * breadth;
+//     }
+//     return "Invalid Input"
+// }
+// console.log(rectangle(2, 3))

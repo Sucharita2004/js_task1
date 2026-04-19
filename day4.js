@@ -85,6 +85,7 @@
 // 5. Use a do-while loop to repeatedly ask the user for input until they type "exit".
 
 
+
 // 6. Write a program that iterates through an array of numbers and prints only the odd numbers using a for...of loop.
 
 // let arr = [1, 2, 3, 4, 5, 6,7,8,9,10,11,12,13,14,15]
